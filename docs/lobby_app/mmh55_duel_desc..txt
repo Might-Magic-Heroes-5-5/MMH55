@@ -24,7 +24,7 @@ Notes:
 
 1. Go to Lobby App -> Settings-> select <Bold>Utility</Bold> button
 2. Generate a map according to <Hyperlink NavigateUri="https://www.moddb.com/mods/might-magic-heroes-55/tutorials/mmh55-generate-a-random-map">the map generation guide</Hyperlink>*
-3. Once saved** you  need to activate map scripts
+3. Once saved** you need to activate map scripts
   -> Go to Lobby App -> Settings-> General Settings -> select "Open the game folder"
   -> Browse bin directory and open MMH55_Mapmixer.exe
   -> From MapMixer browse the map file and apply mapmixer, this will activate scripts. Close the MapMixer app
