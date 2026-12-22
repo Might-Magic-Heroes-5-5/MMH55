@@ -4,10 +4,6 @@
 <TextBlock FontSize="22" Margin="0,5">Custom mode</TextBlock> 
      This mode is meant for all games taking place on human-made maps (mostly symmetrical ones), this includes all multiplayer maps from vanilla or from the compatible maps database at MMH55 discord channel.
 
-<Span Foreground="Red">How to play LAN game vs AI?</Span>
-
-MMH55 utilize new version of the AI which is not compatible with LAN games. In order to play LAN games in multiplayer all players should use <Bold>Utility</Bold> to  play the game so the original ToE AI is used.
-
 <TextBlock FontSize="22" Margin="0,5">Guides</TextBlock> 
 <Hyperlink NavigateUri="https://www.moddb.com/mods/might-magic-heroes-55/tutorials/mmh55-customizing-town-management">Configure Town Management and Governance</Hyperlink>
 <Hyperlink NavigateUri="https://www.moddb.com/mods/might-magic-heroes-55/tutorials/mmh55-difficulty-settings">Adjust map and AI difficulty</Hyperlink>
